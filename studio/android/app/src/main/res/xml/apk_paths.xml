@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The packaged APKs, in the app's external files directory. -->
+<paths>
+    <external-files-path name="apks" path="lua_studio_apks/" />
+</paths>

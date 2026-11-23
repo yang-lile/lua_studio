@@ -1,0 +1,40 @@
+name: lua_studio_workspace
+description: Lua Studio and the player template it packages apps from.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+workspace:
+  - studio
+  - player
+
+# flutter_lua_bridge is not on pub.dev yet: its packages come from git, at
+# one commit. The members depend on them with `any`; to move to a newer
+# flutter_lua_bridge, change `ref` here (all five together).
+dependency_overrides:
+  flutter_lua_bridge:
+    git:
+      url: https://github.com/yang-lile/flutter_lua_bridge.git
+      path: packages/flutter_lua_bridge
+      ref: f3fbb215ac1446cc8bc69ae703baafa2416a488b
+  flutter_lua_bridge_remote:
+    git:
+      url: https://github.com/yang-lile/flutter_lua_bridge.git
+      path: packages/flutter_lua_bridge_remote
+      ref: f3fbb215ac1446cc8bc69ae703baafa2416a488b
+  flutter_lua_bridge_ui:
+    git:
+      url: https://github.com/yang-lile/flutter_lua_bridge.git
+      path: packages/flutter_lua_bridge_ui
+      ref: f3fbb215ac1446cc8bc69ae703baafa2416a488b
+  flutter_lua_bridge_ui_cupertino:
+    git:
+      url: https://github.com/yang-lile/flutter_lua_bridge.git
+      path: packages/flutter_lua_bridge_ui_cupertino
+      ref: f3fbb215ac1446cc8bc69ae703baafa2416a488b
+  flutter_lua_bridge_ui_material:
+    git:
+      url: https://github.com/yang-lile/flutter_lua_bridge.git
+      path: packages/flutter_lua_bridge_ui_material
+      ref: f3fbb215ac1446cc8bc69ae703baafa2416a488b

@@ -1,0 +1,19 @@
+{
+  "name": "lua_player",
+  "version": "1.0.0",
+  "entry": "main",
+  "modules": {
+    "main": {
+      "path": "main.lua",
+      "sha256": "5d28a0516a981caf378b76dbc6ac459a4397aaea1fe63529cd16648d8f81942a"
+    }
+  },
+  "requires": {
+    "libraries": [
+      "core",
+      "material",
+      "cupertino"
+    ],
+    "api": 1
+  }
+}
